@@ -1,0 +1,21 @@
+[package]
+name = "postertiler"
+version = "2026.12.1"
+edition = "2024"
+description = "Turn any image into a giant poster printed on A4 sheets"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/EvanPluchart/PosterTiler"
+publish = false
+
+[dependencies]
+gpui-kit = "1.2.0"
+image = "0.25.10"
+rfd = "0.18.0"
+sha2 = "0.10"
+
+[build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+lto = "thin"
+strip = true
